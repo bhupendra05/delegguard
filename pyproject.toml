@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "delegguard"
+version = "0.1.0"
+description = "Find who can drain your Solana tokens — scans your token accounts for active delegate authorities (approvals) that let someone else move your funds. Zero-dep."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
+keywords = ["solana", "spl-token", "delegate", "approval", "security", "wallet-drainer", "web3"]
+classifiers = ["Topic :: Security", "Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+delegguard = "delegguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bhupendra05/delegguard"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

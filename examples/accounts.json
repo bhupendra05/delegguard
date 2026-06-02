@@ -1,0 +1,5 @@
+[
+  {"pubkey": "TokenAcct1", "mint": "EPjFWdd5USDC", "delegate": "SomeDApp1111", "delegatedAmount": "1000000000"},
+  {"pubkey": "TokenAcct2", "mint": "So111wSOL", "delegate": null, "delegatedAmount": "0"},
+  {"pubkey": "TokenAcct3", "mint": "DezXBONK", "delegate": "Drainer9999", "delegatedAmount": "18446744073709551615"}
+]
